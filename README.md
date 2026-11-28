@@ -1,3 +1,9 @@
+[![Black Friday Deal Finder](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![Rank](https://make.fun/badge/black-friday-deal-finder-01/pergijauheg/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![Reward](https://make.fun/badge/black-friday-deal-finder-01/pergijauheg/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+
+Built for the [Build the best real Black Friday deal finder](https://make.fun/bounty/black-friday-deal-finder-01) competition on make.fun.
+
 # BargainHound — Black Friday Deal Finder 2026
 
 A static deal-finder site of 24 real Black Friday and Cyber Monday 2026
